@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI That Works for Every Taco Bell Team | Amplitude × TACO BELL</title>
+<title>Amplitude × Taco Bell</title>
 <style>
 /* ── RESET ── */
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -14,7 +13,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 76px 0 64px;
+  padding: 32px 0 64px;
 }
 
 /* ── PAGE ── */
@@ -28,7 +27,7 @@ body {
 /* ── PRINT ── */
 @media print {
   * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  @page { size: 850px 1330px; margin: 0; }
+  @page { size: 850px 1125px; margin: 0; }
   html, body { background: #fff !important; padding: 0 !important; margin: 0 !important; display: block !important; width: 850px !important; }
   .page { width: 850px !important; box-shadow: none !important; page-break-inside: avoid; }
   .toolbar { display: none !important; }
@@ -38,7 +37,7 @@ body {
 
 /* ── HEADER ── */
 .header {
-  background: linear-gradient(150deg, #001233 0%, #001A4F 55%, #0a1a55 100%);
+  background: linear-gradient(150deg, #0a0a1a 0%, #0e1020 50%, #100e30 100%);
   padding: 22px 40px 40px;
   position: relative;
   overflow: hidden;
@@ -64,7 +63,7 @@ body {
 .upload-overlay {
   position: absolute;
   inset: -4px;
-  background: rgba(0,82,242,0.25);
+  background: rgba(92,107,192,0.25);
   border: 1.5px dashed rgba(255,255,255,0.5);
   border-radius: 6px;
   display: flex;
@@ -85,51 +84,82 @@ body {
   white-space: nowrap;
 }
 
-/* Amplitude logo (official file, forced white for dark header) */
+/* Amplitude logo */
 .amp-logo-img {
   height: 26px;
   width: auto;
   display: block;
   object-fit: contain;
-  filter: brightness(0) invert(1);
+}
+.amp-logo-svg {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.amp-logo-svg .circle {
+  width: 30px; height: 30px; flex-shrink: 0;
+  background: #fff;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.amp-logo-svg .circle svg { width: 18px; height: 18px; }
+.amp-logo-svg .wordmark {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.2px;
+  line-height: 1;
 }
 
 .logo-divider {
   color: rgba(255,255,255,0.35);
   font-size: 18px;
   font-weight: 300;
-  margin: 0 14px;
+  margin: 0 12px;
   line-height: 1;
   user-select: none;
 }
 
-/* Vertical label in place of a single partner logo */
-.vertical-label {
-  color: #fff;
+.partner-logo-img {
+  height: 26px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.partner-logo-placeholder {
+  color: rgba(255,255,255,0.55);
   font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.5px;
+  border: 1.5px dashed rgba(255,255,255,0.3);
+  padding: 4px 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
+.partner-logo-placeholder svg { width: 14px; height: 14px; opacity: 0.7; }
 
 /* Header content */
 .header-content {
-  max-width: 540px;
+  max-width: 500px;
   position: relative;
   z-index: 3;
 }
 .header h1 {
   color: #fff;
-  font-size: 32px;
+  font-size: 33px;
   font-weight: 700;
   line-height: 1.18;
   letter-spacing: -0.6px;
   margin-bottom: 14px;
 }
 .header-sub {
-  color: rgba(255,255,255,0.7);
+  color: rgba(255,255,255,0.65);
   font-size: 13.5px;
   line-height: 1.6;
-  max-width: 470px;
+  max-width: 430px;
 }
 
 /* 3D shapes */
@@ -145,14 +175,14 @@ body {
 
 /* ── BODY ── */
 .body {
-  padding: 28px 40px 20px;
+  padding: 28px 40px 24px;
   background: #fff;
 }
 
 /* Challenge row */
 .challenge-row {
   display: flex;
-  gap: 32px;
+  gap: 36px;
   align-items: flex-start;
   margin-bottom: 22px;
 }
@@ -162,7 +192,7 @@ body {
   font-weight: 700;
   line-height: 1.45;
   color: #111;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 .challenge-sub {
   font-size: 13px;
@@ -186,21 +216,21 @@ body {
 }
 .challenge-list li::before {
   content: '●';
-  color: #0052F2;
+  color: #111;
   font-size: 10px;
   margin-top: 4px;
   flex-shrink: 0;
 }
 
-/* Right column — quote / image card */
+/* Screenshot area */
 .challenge-right { flex: 0.85; }
 .screenshot-wrap {
   position: relative;
   border-radius: 8px;
   overflow: hidden;
   cursor: pointer;
-  background: #f4f6fb;
-  min-height: 210px;
+  background: #f0f2f8;
+  min-height: 220px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -214,33 +244,37 @@ body {
 }
 .screenshot-placeholder {
   width: 100%;
-  padding: 6px;
+  padding: 20px;
 }
-.quote-card {
+.mock-ui {
   background: #fff;
   border-radius: 8px;
-  box-shadow: 0 6px 24px rgba(0,0,0,0.10);
-  padding: 24px 22px;
-  border-top: 4px solid #0052F2;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.13);
+  overflow: hidden;
 }
-.quote-card .qmark {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 46px;
-  line-height: 0.5;
-  color: #0052F2;
-  display: block;
-  height: 22px;
+.mock-topbar {
+  background: #f8f9fd;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eef0f7;
+  display: flex;
+  gap: 5px;
+  align-items: center;
 }
-.quote-card .qtext {
-  font-size: 15px;
+.mock-dot { width: 8px; height: 8px; border-radius: 50%; }
+.mock-body { padding: 14px 12px; }
+.mock-tag-pill {
+  background: #e8f4fe;
+  color: #1565c0;
+  font-size: 9px;
   font-weight: 700;
-  color: #111;
-  line-height: 1.42;
-  letter-spacing: -0.2px;
-  margin: 6px 0 16px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 10px;
 }
-.quote-card .qname { font-size: 12.5px; font-weight: 700; color: #111; }
-.quote-card .qtitle { font-size: 11px; color: #777; margin-top: 1px; }
+.mock-bars { display: flex; align-items: flex-end; gap: 4px; height: 60px; margin-bottom: 8px; }
+.mock-bar { flex: 1; border-radius: 2px 2px 0 0; }
+.mock-label { font-size: 8px; color: #888; }
 
 .img-overlay {
   position: absolute;
@@ -279,7 +313,6 @@ body {
   padding-top: 18px;
   border-top: 1px solid #ebebeb;
 }
-.body-copy b { color: #111; }
 
 /* Features */
 .features-title {
@@ -307,6 +340,7 @@ body {
   margin-top: 1px;
 }
 .feature-icon-wrap svg { width: 28px; height: 28px; }
+.feature-text {}
 .feature-title {
   font-size: 13px;
   font-weight: 700;
@@ -319,26 +353,6 @@ body {
   color: #555;
   line-height: 1.55;
 }
-
-/* ── QUOTE STRIP ── */
-.quote-strip {
-  background: #fff;
-  padding: 22px 40px 4px;
-}
-.quote-strip-label {
-  text-align: center;
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
-  color: #999;
-  margin-bottom: 16px;
-}
-.quote-strip-row { display: flex; gap: 28px; }
-.qs-item { flex: 1; border-left: 3px solid #0052F2; padding-left: 14px; }
-.qs-text { font-size: 13px; font-style: italic; color: #333; line-height: 1.5; margin-bottom: 6px; }
-.qs-attr { font-size: 11px; color: #777; }
-.qs-attr b { color: #111; font-style: normal; }
 
 /* ── LOGO STRIP ── */
 .logo-strip {
@@ -371,24 +385,24 @@ body {
   padding: 4px;
   border-radius: 4px;
   transition: background 0.15s;
-  flex: 1;
-  height: 72px;
+  min-width: 60px;
 }
 .logo-slot:hover { background: rgba(0,0,0,0.04); }
 .logo-slot:hover .logo-slot-overlay { opacity: 1; }
-/* Each logo sized by equal VISUAL AREA (via inline height) so shapes read the same size */
-.logo-slot-img { width: auto; height: auto; max-width: 100%; opacity: 0.62; filter: grayscale(100%); display: block; }
+.logo-slot-img { height: 28px; width: auto; opacity: 0.35; filter: grayscale(100%); display: block; }
 .logo-slot-text {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
-  color: #b8bcc9;
+  color: #ccc;
   letter-spacing: 0.3px;
+  text-transform: uppercase;
+  font-style: italic;
 }
 .logo-slot-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0,82,242,0.10);
-  border: 1px dashed rgba(0,82,242,0.4);
+  background: rgba(92,107,192,0.12);
+  border: 1px dashed rgba(92,107,192,0.4);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -397,7 +411,7 @@ body {
   transition: opacity 0.15s;
   pointer-events: none;
 }
-.logo-slot-overlay span { font-size: 9px; color: #0052F2; font-weight: 700; }
+.logo-slot-overlay span { font-size: 9px; color: #5c6bc0; font-weight: 700; }
 
 /* ── FOOTER ── */
 .footer {
@@ -412,18 +426,18 @@ body {
 .ae-block { text-align: right; }
 .ae-name { font-size: 12.5px; font-weight: 700; color: #222; }
 .ae-title { font-size: 11px; color: #777; margin-top: 1px; }
-.ae-contact { font-size: 11px; color: #0052F2; margin-top: 2px; }
+.ae-contact { font-size: 11px; color: #5c6bc0; margin-top: 2px; }
 
 /* ── EDIT UI ── */
 [contenteditable] { outline: none; cursor: text; }
-[contenteditable]:hover { background: rgba(0,82,242,0.06); border-radius: 2px; }
-[contenteditable]:focus { background: rgba(0,82,242,0.09); border-radius: 2px; box-shadow: 0 0 0 2px rgba(0,82,242,0.35); }
+[contenteditable]:hover { background: rgba(92,107,192,0.06); border-radius: 2px; }
+[contenteditable]:focus { background: rgba(92,107,192,0.09); border-radius: 2px; box-shadow: 0 0 0 2px rgba(92,107,192,0.35); }
 
 /* Toolbar */
 .toolbar {
   position: fixed;
   top: 16px; left: 50%; transform: translateX(-50%);
-  background: #001A4F;
+  background: #1a1040;
   color: rgba(255,255,255,0.9);
   display: flex; align-items: center; gap: 0;
   border-radius: 24px;
@@ -445,6 +459,14 @@ body {
 .toolbar-item:hover { background: rgba(255,255,255,0.1); }
 .toolbar-sep { width: 1px; background: rgba(255,255,255,0.15); height: 28px; }
 
+@media print {
+  body { background: #fff; padding: 0; }
+  .toolbar { display: none !important; }
+  .page { box-shadow: none; }
+  [contenteditable] { background: none !important; box-shadow: none !important; }
+  .upload-overlay, .img-overlay, .logo-slot-overlay { display: none !important; }
+}
+
 /* Hidden file inputs */
 input[type=file] { display: none; }
 </style>
@@ -452,13 +474,28 @@ input[type=file] { display: none; }
 <body>
 
 <!-- Hidden file inputs -->
+
+
+
+
+
+
+
+
+
+
+
+<!-- Hidden file inputs for image uploads -->
 <input type="file" id="upload-amp-logo" accept="image/*">
+<input type="file" id="upload-partner-logo" accept="image/*">
 <input type="file" id="upload-screenshot" accept="image/*">
 <input type="file" id="upload-logo-0" accept="image/*">
 <input type="file" id="upload-logo-1" accept="image/*">
 <input type="file" id="upload-logo-2" accept="image/*">
 <input type="file" id="upload-logo-3" accept="image/*">
 <input type="file" id="upload-logo-4" accept="image/*">
+<input type="file" id="upload-logo-5" accept="image/*">
+<input type="file" id="upload-logo-6" accept="image/*">
 
 <!-- Toolbar -->
 <div class="toolbar">
@@ -466,11 +503,11 @@ input[type=file] { display: none; }
   <div class="toolbar-sep"></div>
   <span class="toolbar-item">🖼️ Hover images to replace</span>
   <div class="toolbar-sep"></div>
-  <button class="toolbar-item" onclick="saveEdits()">💾 Save edits</button>
+  <button class="toolbar-item" id="save-status" onclick="saveHTML()">💾 Save edits</button>
   <div class="toolbar-sep"></div>
-  <button class="toolbar-item" onclick="window.print()">⬇️ Save as PDF</button>
+  <button class="toolbar-item" onclick="printPDF()">🖨️ Save as PDF</button>
   <div class="toolbar-sep"></div>
-  <button class="toolbar-item" onclick="resetPage()">↺ Reset</button>
+  <button class="toolbar-item" onclick="resetEdits()" style="color:#ff9a9a">↺ Reset</button>
 </div>
 
 <!-- PAGE -->
@@ -482,68 +519,59 @@ input[type=file] { display: none; }
     <!-- 3D shapes -->
     <div class="shapes-wrap">
       <svg viewBox="0 0 380 245" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="190" y="-55" width="155" height="155" rx="22" fill="url(#s1)" opacity="0.9" transform="rotate(18 190 -55)"/>
-        <rect x="270" y="20" width="130" height="130" rx="18" fill="url(#s2)" opacity="0.75" transform="rotate(-8 270 20)"/>
-        <rect x="130" y="10" width="90" height="90" rx="14" fill="url(#s3)" opacity="0.55" transform="rotate(30 130 10)"/>
-        <rect x="300" y="100" width="180" height="180" rx="28" fill="url(#s4)" opacity="0.25" transform="rotate(-15 300 100)"/>
+        <!-- Main big blue rect -->
+        <rect x="190" y="-55" width="155" height="155" rx="22" fill="url(#s1)" opacity="0.9" transform="rotate(18 190 -55)"></rect>
+        <!-- Teal rect behind -->
+        <rect x="270" y="20" width="130" height="130" rx="18" fill="url(#s2)" opacity="0.75" transform="rotate(-8 270 20)"></rect>
+        <!-- Small purple -->
+        <rect x="130" y="10" width="90" height="90" rx="14" fill="url(#s3)" opacity="0.55" transform="rotate(30 130 10)"></rect>
+        <!-- Dark blue large behind everything -->
+        <rect x="300" y="100" width="180" height="180" rx="28" fill="url(#s4)" opacity="0.25" transform="rotate(-15 300 100)"></rect>
         <defs>
-          <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4083FF"/><stop offset="100%" stop-color="#0052F2"/></linearGradient>
-          <linearGradient id="s2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6980FF"/><stop offset="100%" stop-color="#0052F2"/></linearGradient>
-          <linearGradient id="s3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A373FF"/><stop offset="100%" stop-color="#6980FF"/></linearGradient>
-          <linearGradient id="s4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#001A4F"/><stop offset="100%" stop-color="#001233"/></linearGradient>
+          <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4f8ef7"></stop>
+            <stop offset="100%" stop-color="#2563eb"></stop>
+          </linearGradient>
+          <linearGradient id="s2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#06b6d4"></stop>
+            <stop offset="100%" stop-color="#0ea5e9"></stop>
+          </linearGradient>
+          <linearGradient id="s3" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#7c3aed"></stop>
+            <stop offset="100%" stop-color="#6d28d9"></stop>
+          </linearGradient>
+          <linearGradient id="s4" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1e40af"></stop>
+            <stop offset="100%" stop-color="#1e3a8a"></stop>
+          </linearGradient>
         </defs>
       </svg>
     </div>
 
     <!-- Logo bar -->
     <div class="logo-bar">
-      <!-- Amplitude logo (official Wikimedia file) -->
-      <div class="logo-upload-wrap" onclick="document.getElementById('upload-amp-logo').click()" title="Click to replace Amplitude logo">
-        <div id="amp-logo-display">
-          <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI1LjQuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAyNDAwIDUwNi45MiIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMjQwMCA1MDYuOTI7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMTAwNjlGO30KPC9zdHlsZT4KPGc+Cgk8Zz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjI1LjQ4LDExNi4yNGMtMS4zOC0xLjgyLTIuOTUtMi43OC00LjctMi43OGMtMS40NCwwLTIuNzUsMC42NC0zLjYsMS4xOQoJCQljLTEzLjI2LDEwLjQyLTMxLjQsNTQuNTMtNDYuMjcsMTEyLjY3bDEzLjE2LDAuMTVjMjYsMC4yOSw1Mi44NCwwLjYsNzkuMzgsMS4wMWMtNi45OS0yNi42My0xMy42MS00OS40NS0xOS42Ny02Ny44OAoJCQlDMjM0LjkyLDEzMy42NywyMjguOTQsMTIxLjYxLDIyNS40OCwxMTYuMjR6Ii8+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI1NC45OSw0LjE1Yy0xMzcuNTIsMC0yNDksMTExLjQ4LTI0OSwyNDljMCwxMzcuNTIsMTExLjQ4LDI0OSwyNDksMjQ5czI0OS0xMTEuNDgsMjQ5LTI0OQoJCQlDNTAzLjk5LDExNS42MywzOTIuNTEsNC4xNSwyNTQuOTksNC4xNXogTTQzNC4wNCwyNTcuNjdjLTAuMDIsMC4wMi0wLjA0LDAuMDMtMC4wNiwwLjA1Yy0wLjI3LDAuMjItMC41NCwwLjQyLTAuODMsMC42MgoJCQljLTAuMDksMC4wNi0wLjE4LDAuMTMtMC4yOCwwLjE5Yy0wLjE5LDAuMTItMC4zOSwwLjI0LTAuNTgsMC4zNWMtMC4xOCwwLjExLTAuMzYsMC4yMS0wLjU0LDAuMzFjLTAuMDEsMC4wMS0wLjAyLDAuMDEtMC4wMywwLjAyCgkJCWMtMS44MywwLjk2LTMuOTIsMS41MS02LjEzLDEuNTFjLTAuMTgsMC0xMTcuOTUsMC0xMTcuOTUsMGMwLjk0LDMuOTEsMS45Nyw4LjM1LDMuMDksMTMuMThjNi40NiwyNy45MSwyMy42NCwxMDIuMDYsNDEuODgsMTAyLjA2CgkJCWwwLjM2LDAuMDFsMC4yLTAuMDNsMC4zNSwwYzE0LjI1LDAsMjEuNTItMjAuNiwzNy40Ni02NS43NGwwLjE5LTAuNTVjMi41Ni03LjI1LDUuNDUtMTUuNDMsOC41OC0yNC4wOGwwLjgtMi4yMWwwLjAxLDAKCQkJYzAuODEtMi4xNiwyLjg5LTMuNyw1LjM0LTMuN2MzLjE1LDAsNS43MSwyLjU2LDUuNzEsNS43MWMwLDAuNTctMC4wOSwxLjEyLTAuMjQsMS42NGwwLDBsLTAuNjYsMi4yMgoJCQljLTEuNjYsNS4zNy0zLjQzLDEyLjY5LTUuNDcsMjEuMTZjLTkuNSwzOS4zNy0yMy44NSw5OC44NS02MC42Nyw5OC44NWwtMC4yNywwYy0yMy43OS0wLjE5LTM4LjAzLTM4LjIyLTQ0LjExLTU0LjQ2CgkJCWMtMTEuMzctMzAuMzctMTkuOTctNjIuNzMtMjguMjctOTQuMDdIMTYzLjM0bC0yMi41NCw3Mi4xNGwtMC4zMy0wLjI2Yy0yLjA2LDMuMjQtNS42OCw1LjMyLTkuNjcsNS4zMgoJCQljLTYuMjksMC0xMS40NC01LjEyLTExLjQ3LTExLjQxbDAuMDItMC4zOWwxLjM2LTguMTZjMy4xMS0xOC41NCw2Ljg0LTM3Ljc4LDExLjEtNTcuMjNIODUuOTdsLTAuMTctMC4xNwoJCQljLTguMzItMS4yLTE0LjcxLTguNTQtMTQuNzEtMTcuMWMwLTguMzksNS45NC0xNS41NCwxNC4xMi0xNi45OWMwLjc1LTAuMSwyLjI3LTAuMjMsNS4zNi0wLjIzYzAuNjYsMCwxLjQsMCwyLjIzLDAuMDIKCQkJYzE0LjUzLDAuMjUsMjkuOTUsMC40OCw0Ni44NiwwLjdjMjMuOTMtOTcuMjQsNTEuNjUtMTQ2LjYsODIuNC0xNDYuNzRjMzIuOTksMCw1Ny40Nyw3NS4xMiw3Ny4wNiwxNDguNjFsMC4wOCwwLjI5CgkJCWM0MC4yNSwwLjgxLDgzLjE1LDEuOTgsMTI0Ljg2LDQuOTdsMS43NSwwLjE2YzAuNjcsMC4wMSwxLjMzLDAuMDgsMS45NywwLjE4bDAuMjQsMC4wMmMwLjA3LDAuMDEsMC4xNCwwLjAzLDAuMjEsMC4wNQoJCQljMC4wNCwwLjAxLDAuMDcsMC4wMiwwLjExLDAuMDJjNi4wNywxLjIyLDEwLjU3LDYuNTQsMTAuNTcsMTIuOTRDNDM4LjkxLDI1MS41NSw0MzcuMDEsMjU1LjI0LDQzNC4wNCwyNTcuNjd6Ii8+Cgk8L2c+Cgk8Zz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNjQyLjE3LDMxNS40NWwtMTkuNzQsNDguNzhoLTU3LjM1TDY3NC4yLDEwOS41Mmg1MC42NWwxMDguNzQsMjU0LjcyaC01Ni45OGwtMTkuNzQtNDguNzhINjQyLjE3egoJCQkgTTY5OS4xNSwxNzMuOTRsLTM3LjI0LDkyLjczaDc1LjIyTDY5OS4xNSwxNzMuOTR6Ii8+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTExNTYuODIsMjY2LjN2OTcuOTRoLTUxLjc2di05My40N2MwLTI4LjMtMTMuNzgtNDMuNTctMzcuOTgtNDMuNTdjLTEwLjgsMC0yMi43Miw0Ljg0LTMzLjUyLDE5Ljc0CgkJCWMwLjc1LDYuMzMsMS40OSwxMi42NiwxLjQ5LDE5LjM2djk3Ljk0aC01MS43NnYtOTMuNDdjMC0yOC4zLTEzLjc4LTQzLjU3LTM4LjM2LTQzLjU3Yy0xMC4wNSwwLTIxLjIzLDUuOTYtMzEuNjUsMjAuMTF2MTE2LjkzCgkJCWgtNTEuNzZWMTg1Ljg2aDUxLjc2djEwLjhjMTEuMTctMTAuNDMsMjMuMDktMTYuMzksNDMuOTQtMTYuMzljMjIuNzIsMCw0Mi44Miw4Ljk0LDU2Ljk4LDI1LjMyCgkJCWMxOC45OS0xNy41LDM2Ljg3LTI1LjMyLDY0LjgtMjUuMzJDMTEyMi41NiwxODAuMjcsMTE1Ni44MiwyMTQuMTYsMTE1Ni44MiwyNjYuM3oiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTM4NC4zNSwyNzUuMjNjMCw1MS43Ni0zOS40Nyw5Mi43Mi04OC42Myw5Mi43MmMtMjAuMTEsMC0zNi44Ny01LjIxLTUwLjY0LTE0LjE1djk2LjQ1aC01MS43NnYtMjY0LjRoNTEuNzYKCQkJdjEwLjQzYzEzLjc4LTguOTQsMzAuNTQtMTQuMTUsNTAuNjQtMTQuMTVDMTM0NC44NywxODIuMTQsMTM4NC4zNSwyMjIuNzMsMTM4NC4zNSwyNzUuMjN6IE0xMzMzLjMzLDI3NS4yMwoJCQljMC0yNi40NC0xOS4zNi00OS41My00Ni4xOC00OS41M2MtMTUuMjcsMC0zMC41NCw1LjIxLTQyLjA4LDIwLjg1djU2Ljk4YzExLjU0LDE1LjI3LDI2LjgxLDIwLjQ4LDQyLjA4LDIwLjQ4CgkJCUMxMzEzLjk2LDMyNC4wMiwxMzMzLjMzLDMwMS4zLDEzMzMuMzMsMjc1LjIzeiIvPgoJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xNDY1LjE1LDM2NC4yM2gtNTEuNzZWOTkuODRoNTEuNzZWMzY0LjIzeiIvPgoJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xNTExLjcsMTIyLjkzYzAtMTcuNSwxMy43OC0zMC41NCwzMS4yOC0zMC41NGMxNy4xMywwLDMwLjkxLDEzLjAzLDMwLjkxLDMwLjU0CgkJCWMwLDE3LjEzLTEzLjc4LDI5Ljc5LTMwLjkxLDI5Ljc5QzE1MjUuNDgsMTUyLjcyLDE1MTEuNywxNDAuMDYsMTUxMS43LDEyMi45M3ogTTE1NjkuMDUsMTg1Ljg2djE3OC4zOGgtNTEuNzZWMTg1Ljg2SDE1NjkuMDV6Ii8+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTE3NTcuMSwzNjEuNjNjLTIxLjYsNi43LTMxLjI4LDguMTktNDguMDQsOC4xOWMtNDMuMiwwLTcxLjUtMzAuNTQtNzEuNS03Ni43MXYtNjMuNjhoLTM3LjYxdi00My41N2gzNy42MQoJCQl2LTYzLjY4aDUxLjM5djYzLjY4aDY0LjQydjQzLjU3aC02NC40MnY2My4zMWMwLDIwLjExLDEyLjI5LDI5LjQyLDMxLjI4LDI5LjQyYzkuNjgsMCwyMC4xMS0yLjIzLDMwLjE2LTQuODRMMTc1Ny4xLDM2MS42M3oiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTk2NC44OSwzNjQuMjNoLTUxLjc2di0xMi42NmMtMTQuNTIsMTEuNTQtMzAuOTEsMTguMjUtNTEuMDIsMTguMjVjLTQ2LjkyLDAtNzguMi0zMy44OS03OC4yLTg1LjY1di05OC4zMQoJCQloNTEuNzZ2OTMuNDdjMCwyOC4zLDE0LjE1LDQzLjU3LDM4LjM2LDQzLjU3YzEzLjAzLDAsMjcuMTgtNy44MiwzOS4xLTIyLjM0di0xMTQuN2g1MS43NlYzNjQuMjN6Ii8+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTIxODQuNjEsMzY0LjIzaC01MS43NnYtMTAuNDNjLTEzLjc4LDguOTQtMzAuNTQsMTQuMTUtNTAuNjUsMTQuMTVjLTQ5LjE2LDAtODktNDAuNTktODktOTMuMQoJCQljMC01MS43NiwzOS44NS05Mi43Myw4OS05Mi43M2MyMC4xMSwwLDM2Ljg3LDUuMjEsNTAuNjUsMTQuMTVWOTkuODRoNTEuNzZWMzY0LjIzeiBNMjEzMi44NCwzMDMuNTR2LTU2Ljk4CgkJCWMtMTEuNTQtMTUuMjctMjYuODEtMjAuNDgtNDIuMDgtMjAuNDhjLTI3LjE4LDAtNDYuMTgsMjIuNzItNDYuMTgsNDguNzhjMCwyNi40NCwxOC45OSw0OS41Myw0Ni4xOCw0OS41MwoJCQlDMjEwNi4wMywzMjQuMzksMjEyMS4zLDMxOS4xOCwyMTMyLjg0LDMwMy41NHoiLz4KCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjM5NC42MywyODguMjdoLTEzMS40NWM0LjEsMjAuODUsMTcuODgsMzcuMjQsNDYuMTgsMzcuMjRjMTQuNTIsMCwyNC41OC00LjQ3LDMwLjE2LTEzLjQxaDU0CgkJCWMtOS42OCwzNC4yNi00My4yLDU3LjcyLTg1LjI4LDU3LjcyYy01Ny4zNSwwLTk2LjA4LTQxLjMzLTk2LjA4LTk0LjU5YzAtNTUuMTEsMzguMzYtOTQuOTYsOTQuNTktOTQuOTYKCQkJYzUxLjAyLDAsODksMzYuMTIsODksOTEuMjRDMjM5NS43NSwyNzguOTYsMjM5NS4zOCwyODMuMDUsMjM5NC42MywyODguMjd6IE0yMjYzLjU1LDI1Ny43M2g4MC44MQoJCQljLTIuOTgtMjIuMzQtMTYuMzktMzQuNjMtMzcuMjQtMzQuNjNDMjI4Mi4xNywyMjMuMSwyMjY4LjM5LDIzNy42MiwyMjYzLjU1LDI1Ny43M3oiLz4KCTwvZz4KPC9nPgo8L3N2Zz4K" class="amp-logo-img" alt="Amplitude">
-        </div>
-        <div class="upload-overlay"><span>Replace logo</span></div>
+      <!-- Amplitude logo -->
+      <div class="logo-upload-wrap" title="Click to replace Amplitude logo">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAwIDEwMDAiIHdpZHRoPSI1MDAwIiBoZWlnaHQ9IjEwMDAiPgoJPHN0eWxlPgoJCXRzcGFuIHsgd2hpdGUtc3BhY2U6cHJlIH0KCQkuc2hwMCB7IGZpbGw6IHdoaXRlIH0gCgk8L3N0eWxlPgoJPHBhdGggaWQ9IlBhdGggMSIgY2xhc3M9InNocDAiIGQ9Ik00MzguOTUgMjI4LjY0QzQzNi4xOSAyMjUgNDMzLjA1IDIyMy4wOSA0MjkuNTYgMjIzLjA5QzQyNi42OCAyMjMuMDkgNDI0LjA1IDIyNC4zOCA0MjIuMzYgMjI1LjQ2QzM5NS44NCAyNDYuMjkgMzU5LjU1IDMzNC41MyAzMjkuODEgNDUwLjhMMzU2LjE0IDQ1MS4xQzQwOC4xMyA0NTEuNjkgNDYxLjgyIDQ1Mi4zIDUxNC44OSA0NTMuMTJDNTAwLjkgMzk5Ljg2IDQ4Ny42OCAzNTQuMjEgNDc1LjU2IDMxNy4zNkM0NTcuODUgMjYzLjUgNDQ1Ljg4IDIzOS4zOSA0MzguOTUgMjI4LjY0WiIgLz4KCTxwYXRoIGlkPSJQYXRoIDIiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xhc3M9InNocDAiIGQ9Ik05OTUuOTkgNTAyLjQ3Qzk5NS45OSA3NzcuNSA3NzMuMDMgMTAwMC40NyA0OTcuOTkgMTAwMC40N0MyMjIuOTUgMTAwMC40NyAtMC4wMSA3NzcuNSAtMC4wMSA1MDIuNDdDLTAuMDEgMjI3LjQzIDIyMi45NSA0LjQ3IDQ5Ny45OSA0LjQ3Qzc3My4wMyA0LjQ3IDk5NS45OSAyMjcuNDMgOTk1Ljk5IDUwMi40N1pNODY1LjgxIDQ5MS4wOEM4NjUuODEgNDc4LjI5IDg1Ni44IDQ2Ny42MyA4NDQuNjYgNDY1LjJDODQ0LjU5IDQ2NS4xOSA4NDQuNTIgNDY1LjE3IDg0NC40NCA0NjUuMTVDODQ0LjMgNDY1LjEzIDg0NC4xNiA0NjUuMDggODQ0LjAyIDQ2NS4wNkw4NDMuNTMgNDY1LjAxQzg0Mi4yNCA0NjQuOCA4NDAuOTMgNDY0LjY3IDgzOS41OSA0NjQuNjVMODM2LjEgNDY0LjMyQzc1Mi42OSA0NTguMzUgNjY2Ljg4IDQ1NiA1ODYuMzggNDU0LjM5TDU4Ni4yMiA0NTMuOEM1NDcuMDQgMzA2Ljg0IDQ5OC4xIDE1Ni41OSA0MzIuMTEgMTU2LjU5QzM3MC42MiAxNTYuODcgMzE1LjE5IDI1NS41OSAyNjcuMzIgNDUwLjA3QzIzMy41IDQ0OS42NCAyMDIuNjcgNDQ5LjE3IDE3My42IDQ0OC42N0MxNzEuOTUgNDQ4LjY0IDE3MC40NyA0NDguNjMgMTY5LjE1IDQ0OC42M0MxNjIuOTUgNDQ4LjYzIDE1OS45MiA0NDguODkgMTU4LjQyIDQ0OS4wOUMxNDIuMDUgNDUxLjk5IDEzMC4xNyA0NjYuMjcgMTMwLjE3IDQ4My4wNkMxMzAuMTcgNTAwLjE4IDE0Mi45NSA1MTQuODYgMTU5LjYgNTE3LjI2TDE1OS45NCA1MTcuNjFMMjUxLjY0IDUxNy42MUMyNDMuMTMgNTU2LjUyIDIzNS42NyA1OTUgMjI5LjQ0IDYzMi4wN0wyMjYuNzEgNjQ4LjM5TDIyNi42OCA2NDkuMTdDMjI2Ljc0IDY2MS43NiAyMzcuMDMgNjcyIDI0OS42MSA2NzJDMjU3LjU5IDY3MiAyNjQuODIgNjY3Ljg0IDI2OC45NSA2NjEuMzZMMjY5LjYgNjYxLjg4TDMxNC42OCA1MTcuNjFMNTMxLjgyIDUxNy42MUM1NDguNDEgNTgwLjI5IDU2NS42MiA2NDUuMDEgNTg4LjM2IDcwNS43NUM2MDAuNTIgNzM4LjIzIDYyOC45OSA4MTQuMyA2NzYuNTcgODE0LjY4TDY3Ny4xMSA4MTQuNjhDNzUwLjc1IDgxNC42OCA3NzkuNDUgNjk1LjczIDc5OC40NiA2MTYuOTlDODAyLjU0IDYwMC4wNSA4MDYuMDcgNTg1LjQyIDgwOS40IDU3NC42N0w4MTAuNzMgNTcwLjIzTDgxMC43MiA1NzAuMjNDODExLjA0IDU2OS4xOSA4MTEuMjEgNTY4LjA5IDgxMS4yMSA1NjYuOTRDODExLjIxIDU2MC42NCA4MDYuMSA1NTUuNTMgNzk5LjggNTU1LjUzQzc5NC45MSA1NTUuNTMgNzkwLjc1IDU1OC42IDc4OS4xMiA1NjIuOTJMNzg5LjEgNTYyLjkxTDc4Ny41IDU2Ny4zM0M3ODEuMjUgNTg0LjYzIDc3NS40NyA2MDAuOTkgNzcwLjM1IDYxNS40OUw3NjkuOTYgNjE2LjU4QzczOC4wOSA3MDYuODUgNzIzLjU0IDc0OC4wNSA2OTUuMDQgNzQ4LjA2TDY5NC4zNCA3NDguMDVMNjkzLjk0IDc0OC4xMUw2OTMuMjMgNzQ4LjA5QzY1Ni43NSA3NDguMDkgNjIyLjQgNTk5Ljc5IDYwOS40NyA1NDMuOTdDNjA3LjIzIDUzNC4zIDYwNS4xOCA1MjUuNDIgNjAzLjI5IDUxNy42MUw4MzkuMTggNTE3LjYxQzg0My42MSA1MTcuNjEgODQ3Ljc4IDUxNi41IDg1MS40NCA1MTQuNThDODUxLjQ3IDUxNC41NyA4NTEuNDkgNTE0LjU2IDg1MS41MSA1MTQuNTVDODUxLjg4IDUxNC4zNiA4NTIuMjMgNTE0LjE0IDg1Mi41OSA1MTMuOTNDODUyLjk5IDUxMy43IDg1My4zOCA1MTMuNDcgODUzLjc2IDUxMy4yMkM4NTMuOTUgNTEzLjEgODU0LjEzIDUxMi45NyA4NTQuMzEgNTEyLjg0Qzg1NC44OCA1MTIuNDUgODU1LjQzIDUxMi4wNCA4NTUuOTcgNTExLjZDODU2LjAxIDUxMS41NyA4NTYuMDQgNTExLjU0IDg1Ni4wOCA1MTEuNTFDODYyLjAyIDUwNi42NCA4NjUuODEgNDk5LjI2IDg2NS44MSA0OTEuMDhaTTEyNzIuMzUgNjI3LjA3TDEyMzIuODcgNzI0LjY0TDExMTguMTggNzI0LjY0TDEzMzYuNCAyMTUuMjFMMTQzNy42OSAyMTUuMjFMMTY1NS4xNiA3MjQuNjRMMTU0MS4yMSA3MjQuNjRMMTUwMS43NCA2MjcuMDdMMTI3Mi4zNSA2MjcuMDdaTTEzODYuMyAzNDQuMDVMMTMxMS44MiA1MjkuNUwxNDYyLjI3IDUyOS41TDEzODYuMyAzNDQuMDVaTTIzMDEuNjMgNTI4Ljc2TDIzMDEuNjMgNzI0LjY0TDIxOTguMTEgNzI0LjY0TDIxOTguMTEgNTM3LjdDMjE5OC4xMSA0ODEuMDkgMjE3MC41NSA0NTAuNTYgMjEyMi4xNCA0NTAuNTZDMjEwMC41NCA0NTAuNTYgMjA3Ni43MSA0NjAuMjQgMjA1NS4xMSA0OTAuMDNDMjA1Ni42IDUwMi42OSAyMDU4LjA5IDUxNS4zNSAyMDU4LjA5IDUyOC43NkwyMDU4LjA5IDcyNC42NEwxOTU0LjU2IDcyNC42NEwxOTU0LjU2IDUzNy43QzE5NTQuNTYgNDgxLjA5IDE5MjcuMDEgNDUwLjU2IDE4NzcuODUgNDUwLjU2QzE4NTcuNzQgNDUwLjU2IDE4MzUuNCA0NjIuNDcgMTgxNC41NSA0OTAuNzhMMTgxNC41NSA3MjQuNjRMMTcxMS4wMiA3MjQuNjRMMTcxMS4wMiAzNjcuODlMMTgxNC41NSAzNjcuODlMMTgxNC41NSAzODkuNDlDMTgzNi44OSAzNjguNjMgMTg2MC43MiAzNTYuNzIgMTkwMi40MyAzNTYuNzJDMTk0Ny44NiAzNTYuNzIgMTk4OC4wOCAzNzQuNTkgMjAxNi4zOCA0MDcuMzZDMjA1NC4zNyAzNzIuMzYgMjA5MC4xMSAzNTYuNzIgMjE0NS45NyAzNTYuNzJDMjIzMy4xMSAzNTYuNzIgMjMwMS42MyA0MjQuNDkgMjMwMS42MyA1MjguNzZaTTI3NTYuNjkgNTQ2LjYzQzI3NTYuNjkgNjUwLjE2IDI2NzcuNzUgNzMyLjA4IDI1NzkuNDMgNzMyLjA4QzI1MzkuMjIgNzMyLjA4IDI1MDUuNyA3MjEuNjYgMjQ3OC4xNCA3MDMuNzhMMjQ3OC4xNCA4OTYuNjhMMjM3NC42MiA4OTYuNjhMMjM3NC42MiAzNjcuODlMMjQ3OC4xNCAzNjcuODlMMjQ3OC4xNCAzODguNzRDMjUwNS43IDM3MC44NiAyNTM5LjIyIDM2MC40NCAyNTc5LjQzIDM2MC40NEMyNjc3Ljc1IDM2MC40NCAyNzU2LjY5IDQ0MS42MiAyNzU2LjY5IDU0Ni42M1pNMjY1NC42NiA1NDYuNjNDMjY1NC42NiA0OTMuNzUgMjYxNS45MyA0NDcuNTggMjU2Mi4zIDQ0Ny41OEMyNTMxLjc3IDQ0Ny41OCAyNTAxLjIzIDQ1OCAyNDc4LjE0IDQ4OS4yOUwyNDc4LjE0IDYwMy4yNEMyNTAxLjIzIDYzMy43NyAyNTMxLjc3IDY0NC4yIDI1NjIuMyA2NDQuMkMyNjE1LjkzIDY0NC4yIDI2NTQuNjYgNTk4Ljc3IDI2NTQuNjYgNTQ2LjYzWk0yOTE4LjMxIDcyNC42NEwyODE0Ljc4IDcyNC42NEwyODE0Ljc4IDE5NS44NEwyOTE4LjMxIDE5NS44NEwyOTE4LjMxIDcyNC42NFpNMzEyNi4wOSA3MjQuNjRMMzAyMi41NyA3MjQuNjRMMzAyMi41NyAzNjcuODlMMzEyNi4wOSAzNjcuODlMMzEyNi4wOSA3MjQuNjRaTTMwMTEuNCAyNDIuMDJDMzAxMS40IDIwNy4wMSAzMDM4Ljk1IDE4MC45NSAzMDczLjk2IDE4MC45NUMzMTA4LjIyIDE4MC45NSAzMTM1Ljc4IDIwNy4wMSAzMTM1Ljc4IDI0Mi4wMkMzMTM1Ljc4IDI3Ni4yOCAzMTA4LjIyIDMwMS42IDMwNzMuOTYgMzAxLjZDMzAzOC45NSAzMDEuNiAzMDExLjQgMjc2LjI4IDMwMTEuNCAyNDIuMDJaTTM1MDIuMiA3MTkuNDJDMzQ1OS4wMSA3MzIuODMgMzQzOS42NCA3MzUuODEgMzQwNi4xMyA3MzUuODFDMzMxOS43MyA3MzUuODEgMzI2My4xMyA2NzQuNzQgMzI2My4xMyA1ODIuMzhMMzI2My4xMyA0NTUuMDNMMzE4Ny45MSA0NTUuMDNMMzE4Ny45MSAzNjcuODlMMzI2My4xMyAzNjcuODlMMzI2My4xMyAyNDAuNTNMMzM2NS45MSAyNDAuNTNMMzM2NS45MSAzNjcuODlMMzQ5NC43NiAzNjcuODlMMzQ5NC43NiA0NTUuMDNMMzM2NS45MSA0NTUuMDNMMzM2NS45MSA1ODEuNjRDMzM2NS45MSA2MjEuODYgMzM5MC40OSA2NDAuNDggMzQyOC40NyA2NDAuNDhDMzQ0Ny44MyA2NDAuNDggMzQ2OC42OSA2MzYuMDEgMzQ4OC44IDYzMC44TDM1MDIuMiA3MTkuNDJaTTM5MTcuNzkgNzI0LjY0TDM4MTQuMjYgNzI0LjY0TDM4MTQuMjYgNjk5LjMxQzM3ODUuMjIgNzIyLjQgMzc1Mi40NCA3MzUuODEgMzcxMi4yMyA3MzUuODFDMzYxOC4zOCA3MzUuODEgMzU1NS44MiA2NjguMDMgMzU1NS44MiA1NjQuNTFMMzU1NS44MiAzNjcuODlMMzY1OS4zNSAzNjcuODlMMzY1OS4zNSA1NTQuODNDMzY1OS4zNSA2MTEuNDMgMzY4Ny42NSA2NDEuOTcgMzczNi4wNiA2NDEuOTdDMzc2Mi4xMyA2NDEuOTcgMzc5MC40MyA2MjYuMzMgMzgxNC4yNiA1OTcuMjhMMzgxNC4yNiAzNjcuODlMMzkxNy43OSAzNjcuODlMMzkxNy43OSA3MjQuNjRaTTQzNTcuMjEgNzI0LjY0TDQyNTMuNjkgNzI0LjY0TDQyNTMuNjkgNzAzLjc4QzQyMjYuMTMgNzIxLjY2IDQxOTIuNjIgNzMyLjA4IDQxNTIuNCA3MzIuMDhDNDA1NC4wOSA3MzIuMDggMzk3NC4zOSA2NTAuOSAzOTc0LjM5IDU0NS44OUMzOTc0LjM5IDQ0Mi4zNiA0MDU0LjA5IDM2MC40NCA0MTUyLjQgMzYwLjQ0QzQxOTIuNjIgMzYwLjQ0IDQyMjYuMTMgMzcwLjg2IDQyNTMuNjkgMzg4Ljc0TDQyNTMuNjkgMTk1Ljg0TDQzNTcuMjEgMTk1Ljg0TDQzNTcuMjEgNzI0LjY0Wk00MjUzLjY5IDYwMy4yNEw0MjUzLjY5IDQ4OS4yOUM0MjMwLjYgNDU4Ljc1IDQyMDAuMDYgNDQ4LjMyIDQxNjkuNTMgNDQ4LjMyQzQxMTUuMTYgNDQ4LjMyIDQwNzcuMTcgNDkzLjc1IDQwNzcuMTcgNTQ1Ljg5QzQwNzcuMTcgNTk4Ljc3IDQxMTUuMTYgNjQ0Ljk1IDQxNjkuNTMgNjQ0Ljk1QzQyMDAuMDYgNjQ0Ljk1IDQyMzAuNiA2MzQuNTIgNDI1My42OSA2MDMuMjRaTTQ3NzcuMjcgNTcyLjdMNDUxNC4zNiA1NzIuN0M0NTIyLjU1IDYxNC40MSA0NTUwLjExIDY0Ny4xOCA0NjA2LjcxIDY0Ny4xOEM0NjM1Ljc2IDY0Ny4xOCA0NjU1Ljg3IDYzOC4yNCA0NjY3LjA0IDYyMC4zN0w0Nzc1LjAzIDYyMC4zN0M0NzU1LjY3IDY4OC44OSA0Njg4LjY0IDczNS44MSA0NjA0LjQ4IDczNS44MUM0NDg5Ljc4IDczNS44MSA0NDEyLjMyIDY1My4xNCA0NDEyLjMyIDU0Ni42M0M0NDEyLjMyIDQzNi40MSA0NDg5LjA0IDM1Ni43MSA0NjAxLjUgMzU2LjcxQzQ3MDMuNTMgMzU2LjcxIDQ3NzkuNSA0MjguOTYgNDc3OS41IDUzOS4xOEM0Nzc5LjUgNTU0LjA4IDQ3NzguNzYgNTYyLjI3IDQ3NzcuMjcgNTcyLjdaTTQ1MTUuMSA1MTEuNjNMNDY3Ni43MiA1MTEuNjNDNDY3MC43NiA0NjYuOTQgNDY0My45NSA0NDIuMzYgNDYwMi4yNCA0NDIuMzZDNDU1Mi4zNCA0NDIuMzYgNDUyNC43OSA0NzEuNDEgNDUxNS4xIDUxMS42M1oiIC8+Cjwvc3ZnPg==" class="amp-logo-img" id="amp-logo-display" style="height:26px;width:auto">
+        
       </div>
 
       <span class="logo-divider">×</span>
 
-      \g<1>TACO BELL\g<2>
+      <!-- Partner logo -->
+      <div class="logo-upload-wrap" id="partner-logo-wrap" title="Click to upload partner logo">
+        <div id="partner-logo-display"><span style="color:#fff;font-size:17px;font-weight:800;letter-spacing:2px;">TACO BELL</span></div>
+        
+      </div>
     </div>
 
     <!-- Headline -->
     <div class="header-content">
-      \g<1>AI That Works for Every Taco Bell Team\g<2>
-      \g<1>As Taco Bell launches its next-generation app, Amplitude gives your digital, analytics, and marketing teams one platform to measure the launch, act on feedback, and personalize every order.\g<2>
+      <h1 contenteditable="true" data-key="headline">AI That Works for<br>Every Taco Bell Team</h1>
+      <p contenteditable="true" class="header-sub" data-key="header-sub">As Taco Bell launches its next-generation app, Amplitude gives your digital, analytics, and marketing teams one platform to measure the launch, act on feedback, and personalize every order.</p>
     </div>
 
   </div><!-- /header -->
-
-  <!-- LOGO STRIP (trusted-by, directly under header) -->
-  <div class="logo-strip" style="border-top:none;">
-    <div class="logo-strip-label" contenteditable="true">Teams building on Amplitude</div>
-    <div class="logos-row" id="logos-row">
-      <div class="logo-slot" onclick="triggerLogoUpload(0)" title="Click to replace with a logo image">
-        <span class="logo-slot-text" contenteditable="true">Burger King</span>
-        <div class="logo-slot-overlay"><span>Replace</span></div>
-      </div>
-      <div class="logo-slot" onclick="triggerLogoUpload(1)" title="Click to replace with a logo image">
-        <span class="logo-slot-text" contenteditable="true">Chick-fil-A</span>
-        <div class="logo-slot-overlay"><span>Replace</span></div>
-      </div>
-      <div class="logo-slot" onclick="triggerLogoUpload(2)" title="Click to replace with a logo image">
-        <span class="logo-slot-text" contenteditable="true">Jersey Mike's</span>
-        <div class="logo-slot-overlay"><span>Replace</span></div>
-      </div>
-      <div class="logo-slot" onclick="triggerLogoUpload(3)" title="Click to replace with a logo image">
-        <span class="logo-slot-text" contenteditable="true">DoorDash</span>
-        <div class="logo-slot-overlay"><span>Replace</span></div>
-      </div>
-      <div class="logo-slot" onclick="triggerLogoUpload(4)" title="Click to replace with a logo image">
-        <span class="logo-slot-text" contenteditable="true">Instacart</span>
-        <div class="logo-slot-overlay"><span>Replace</span></div>
-      </div>
-    </div>
-  </div>
 
   <!-- BODY -->
   <div class="body">
@@ -552,85 +580,95 @@ input[type=file] { display: none; }
     <div class="challenge-row">
 
       <div class="challenge-left">
-        \g<1>Your team is shipping a brand-new app while still running today's digital experience at national scale. Launch KPIs need real-time baselines, leadership needs same-day reads during rollout volatility, and every insight that waits in a BI queue is a merchandising or UX fix that ships a week late.\g<2>
-        \g<1>Across the business, teams struggle to:\g<2>
+        <p contenteditable="true" class="challenge-intro" data-key="challenge-intro">Your team is shipping a brand-new app while still running today’s digital experience at national scale — and a fragmented stack isn’t built for that pace.</p>
+        <p contenteditable="true" class="challenge-sub" data-key="challenge-sub">Too often, that means teams can’t:</p>
         <ul class="challenge-list" id="challenge-list">
-          <li><span contenteditable="true"><b>Self-serve analytics, no BI bottleneck.</b> Anyone on your digital team builds same-day dashboards and answers their own questions in minutes — fast enough to change merchandising and UX in flight.</span></li>
-          <li><span contenteditable="true"><b>Experimentation at scale.</b> Flags, rollouts, and analysis in one place. Your team already grew testing velocity from ~4 to ~60 experiments in a single year — keep compounding it through the new app era.</span></li>
-          <li><span contenteditable="true"><b>Session Replay + AI feedback, one platform.</b> See the why behind every drop-off, flag rage clicks, and aggregate user feedback with AI — without paying for a separate replay vendor.</span></li>
-          <li><span contenteditable="true"><b>Guides, Surveys &amp; Agents for launch day.</b> In-app banners, CSAT surveys, and AI agents that monitor launch KPIs and recommend action before small issues become big ones.</span></li>
+          <li><span contenteditable="true" data-key="bullet-0">Get same-day reads during launch volatility — insights that wait in a BI queue are merch and UX fixes that ship a week late</span></li>
+          <li><span contenteditable="true" data-key="bullet-1">Baseline and monitor launch KPIs in real time, so leadership can act while the rollout is still in flight</span></li>
+          <li><span contenteditable="true" data-key="bullet-2">See the why behind drop-offs without stitching together a separate replay vendor, standalone testing tools, and scattered feedback</span></li>
+          <li><span contenteditable="true" data-key="bullet-3">Enforce a clean-slate event taxonomy for the new app while the old instrumentation is still live</span></li>
         </ul>
       </div>
 
       <div class="challenge-right">
         <div class="screenshot-wrap" id="screenshot-wrap">
           <div class="screenshot-placeholder" id="screenshot-placeholder">
-            <div class="quote-card">
-              <div style="font-size:40px;font-weight:800;\g<1>&ldquo;\g<2>
-              \g<1>With the data from Amplitude, anyone on the marketing team can see the data on their own, without having to ask the IT team for access.\g<2>
-              \g<1>Kelly McGee\g<2>
-              \g<1>Director, Digital Marketing, Jersey Mike's Subs\g<2>
+            <div class="mock-ui">
+              <div class="mock-topbar">
+                <div class="mock-dot" style="background:#ff5f57"></div>
+                <div class="mock-dot" style="background:#ffbd2e"></div>
+                <div class="mock-dot" style="background:#28c840"></div>
+              </div>
+              <div class="mock-body">
+                <div class="mock-tag-pill">↑ Launch KPIs · real-time</div>
+                <div class="mock-bars">
+                  <div class="mock-bar" style="height:35%;background:#c7d2fe"></div>
+                  <div class="mock-bar" style="height:52%;background:#c7d2fe"></div>
+                  <div class="mock-bar" style="height:42%;background:#c7d2fe"></div>
+                  <div class="mock-bar" style="height:75%;background:#6366f1"></div>
+                  <div class="mock-bar" style="height:58%;background:#c7d2fe"></div>
+                  <div class="mock-bar" style="height:88%;background:#22c55e"></div>
+                  <div class="mock-bar" style="height:68%;background:#c7d2fe"></div>
+                </div>
+                <div class="mock-label">Launch monitoring · Amplitude Analytics</div>
+              </div>
             </div>
           </div>
           <img class="screenshot-img" id="screenshot-img" src="" alt="" style="display:none;">
-          <div class="img-overlay" id="screenshot-overlay">
-            <button class="img-overlay-btn" onclick="document.getElementById('upload-screenshot').click()">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1v8M4 4l3-3 3 3" stroke="#333" stroke-width="1.5" stroke-linecap="round"/><path d="M1 10v2a1 1 0 001 1h10a1 1 0 001-1v-2" stroke="#333" stroke-width="1.5" stroke-linecap="round"/></svg>
-              Replace with image
-            </button>
-            <button class="img-overlay-btn danger" id="remove-screenshot-btn" style="display:none" onclick="removeScreenshot()">✕ Remove</button>
-          </div>
+          
         </div>
       </div>
 
     </div><!-- /challenge-row -->
 
     <!-- Body copy -->
-    \g<1>Meanwhile the tooling is fragmented: a separate session replay vendor, standalone testing tools, and feedback scattered across channels. Each extra system adds cost, slows the read on what's working, and makes a clean-slate taxonomy for the new app harder to enforce.\g<2>
+    <p contenteditable="true" class="body-copy" data-key="body-copy">Amplitude gives Taco Bell one platform for analytics, experimentation, session replay, and in-app engagement — so every team can ask its own questions, ship its own tests, and act on customer feedback the same day. Your team already grew testing velocity from ~4 to ~60 experiments in a single year; the new app era is the moment to compound it.</p>
 
     <!-- Features -->
-    \g<1>One platform to go from data to trusted decisions\g<2>
+    <div contenteditable="true" class="features-title" data-key="features-title">The Amplitude AI Analytics Platform Is Now Fully Agentic</div>
     <div class="features-grid">
 
       <div class="feature">
         <div class="feature-icon-wrap">
-          <!-- Funnel / omnichannel -->
+          <!-- Funnel icon -->
           <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 6h20l-7 9v7l-6-3v-4L4 6z" stroke="#0052F2" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+            <path d="M4 6h20l-7 9v7l-6-3v-4L4 6z" stroke="#111" stroke-width="1.6" stroke-linejoin="round" fill="none"></path>
           </svg>
         </div>
         <div class="feature-text">
-          <div class="feature-title" contenteditable="true">Governed behavioral layer</div>
-          <div class="feature-desc" contenteditable="true">Time-ordered customer journeys and a governed taxonomy turn raw events into “official,” deterministic charts every team can trust.</div>
+          <div contenteditable="true" class="feature-title" data-key="feat1-title">Self-Serve Analytics, No BI Queue</div>
+          <div contenteditable="true" class="feature-desc" data-key="feat1-desc">Anyone on your digital team builds same-day dashboards and funnels — see which journeys convert, where users drop off, and change merchandising and UX in flight.</div>
         </div>
       </div>
 
       <div class="feature">
         <div class="feature-icon-wrap">
-          <!-- Revenue / conversion trend -->
+          <!-- AI chat icon -->
           <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 24V4" stroke="#0052F2" stroke-width="1.6" stroke-linecap="round"/>
-            <path d="M4 24h20" stroke="#0052F2" stroke-width="1.6" stroke-linecap="round"/>
-            <path d="M7 18l5-5 4 3 7-8" stroke="#0052F2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M21 8h3v3" stroke="#0052F2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="3" y="5" width="18" height="13" rx="3" stroke="#111" stroke-width="1.6"></rect>
+            <path d="M7 19l-3 4v-4" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M23 10l2 2-2 2" stroke="#111" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M8 11h8M8 14h5" stroke="#111" stroke-width="1.4" stroke-linecap="round"></path>
           </svg>
         </div>
         <div class="feature-text">
-          <div class="feature-title" contenteditable="true">AI that never stops working</div>
-          <div class="feature-desc" contenteditable="true">A Global Agent plus purpose-built agents continuously monitor product data and surface insight, so answers no longer wait on the data team.</div>
+          <div contenteditable="true" class="feature-title" data-key="feat2-title">Agents &amp; AI Feedback</div>
+          <div contenteditable="true" class="feature-desc" data-key="feat2-desc">Ask questions in plain language — no data expertise needed. Agents monitor launch dashboards, surface anomalies, and AI aggregates user feedback from every channel into action.</div>
         </div>
       </div>
 
       <div class="feature">
         <div class="feature-icon-wrap">
-          <!-- Loyalty / repeat -->
+          <!-- Experiment icon -->
           <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M14 24S4 17.5 4 10.5A5.5 5.5 0 0114 8a5.5 5.5 0 0110 2.5C24 17.5 14 24 14 24z" stroke="#0052F2" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+            <path d="M10 4v10l-5 8h18l-5-8V4" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M8 4h12" stroke="#111" stroke-width="1.6" stroke-linecap="round"></path>
+            <circle cx="17" cy="18" r="2" fill="#111" opacity="0.3"></circle>
           </svg>
         </div>
         <div class="feature-text">
-          <div class="feature-title" contenteditable="true">Insight to action in one place</div>
-          <div class="feature-desc" contenteditable="true">Experimentation, surveys, in-product guides, and cohort delivery to downstream channels turn insight into measurable outcomes.</div>
+          <div contenteditable="true" class="feature-title" data-key="feat3-title">Experiment, Replay &amp; Guides</div>
+          <div contenteditable="true" class="feature-desc" data-key="feat3-desc">Flags, rollouts, and analysis in one place. Session replay shows the why behind every drop-off, and in-app guides and surveys handle launch-day engagement — one platform, not three vendors.</div>
         </div>
       </div>
 
@@ -638,24 +676,137 @@ input[type=file] { display: none; }
 
   </div><!-- /body -->
 
-  <!-- QUOTE STRIP removed — no verified verbatim customer quotes to display -->
-
-
-  <!-- LOGO STRIP moved to top (trusted-by band under header) -->
+  <!-- LOGO STRIP -->
+  <div class="logo-strip">
+    <div contenteditable="true" class="logo-strip-label" data-key="logo-label">Digital leaders in food &amp; beverage choose Amplitude</div>
+    <div class="logos-row" id="logos-row">
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-0">BURGER KING</span>
+        
+      </div>
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-1">CHICK-FIL-A</span>
+        
+      </div>
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-2">JERSEY MIKE’S</span>
+        
+      </div>
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-3">DOORDASH</span>
+        
+      </div>
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-4">INSTACART</span>
+        
+      </div>
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-5">COCA-COLA FEMSA</span>
+        
+      </div>
+      <div class="logo-slot" title="Click to upload logo">
+        <span contenteditable="true" class="logo-slot-text" data-key="logo-6"><br></span>
+        
+      </div>
+    </div>
+  </div>
 
   <!-- FOOTER -->
   <div class="footer">
-    <div class="footer-copy">© 2026 Amplitude Inc. All Rights Reserved.</div>
+    <div class="footer-copy">© 2026 Amplitude Inc. Confidential. All Rights Reserved.</div>
     <div class="ae-block">
-      \g<1>Sean Bell McDermott\g<2>
-      \g<1>Enterprise Account Executive\g<2>
-      \g<1>seanbell.mcdermott@amplitude.com\g<2>
+      <div contenteditable="true" class="ae-name" data-key="ae-name">Sean Bell McDermott</div>
+      <div contenteditable="true" class="ae-title" data-key="ae-title">Enterprise Account Executive</div>
+      <div contenteditable="true" class="ae-contact" data-key="ae-contact">seanbell.mcdermott@amplitude.com</div>
     </div>
   </div>
 
 </div><!-- /page -->
 
 <script>
+const STORAGE_KEY = 'taco-bell-one-pager-edits';
+
+// ── Persist edits to localStorage on every change ──
+function saveToStorage() {
+  const data = {};
+  document.querySelectorAll('[contenteditable][data-key]').forEach(el => {
+    data[el.dataset.key] = el.innerHTML;
+  });
+  // Also save uploaded image srcs
+  const ssImg = document.getElementById('screenshot-img');
+  if (ssImg && ssImg.src && ssImg.style.display !== 'none') data['__screenshot'] = ssImg.src;
+  const ampLogo = document.getElementById('amp-logo-display');
+  if (ampLogo && ampLogo.src && !ampLogo.src.startsWith('data:image/svg+xml;base64,PHN')) data['__amp-logo'] = ampLogo.src;
+  const partnerLogo = document.getElementById('partner-logo-display').querySelector('img');
+  if (partnerLogo) data['__partner-logo'] = partnerLogo.src;
+  document.querySelectorAll('.logo-slot').forEach((slot, i) => {
+    const img = slot.querySelector('.logo-slot-img');
+    if (img && img.src) data['__logo-' + i] = img.src;
+  });
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  // Flash saved indicator
+  const btn = document.getElementById('save-status');
+  if (btn) { btn.textContent = '✓ Saved'; setTimeout(() => { btn.textContent = '💾 Save edits'; }, 1500); }
+}
+
+// ── Restore edits from localStorage on load ──
+function restoreFromStorage() {
+  let data;
+  try { data = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch(e) { return; }
+  document.querySelectorAll('[contenteditable][data-key]').forEach(el => {
+    if (data[el.dataset.key] !== undefined) el.innerHTML = data[el.dataset.key];
+  });
+  if (data['__screenshot']) {
+    const img = document.getElementById('screenshot-img');
+    img.src = data['__screenshot']; img.style.display = 'block';
+    document.getElementById('screenshot-placeholder').style.display = 'none';
+    document.getElementById('remove-screenshot-btn').style.display = 'flex';
+  }
+  if (data['__amp-logo']) {
+    document.getElementById('amp-logo-display').src = data['__amp-logo'];
+  }
+  if (data['__partner-logo']) {
+    document.getElementById('partner-logo-display').innerHTML = `<img src="${data['__partner-logo']}" class="partner-logo-img" alt="Partner">`;
+  }
+  document.querySelectorAll('.logo-slot').forEach((slot, i) => {
+    if (data['__logo-' + i]) {
+      const textEl = slot.querySelector('.logo-slot-text');
+      if (textEl) textEl.style.display = 'none';
+      let imgEl = slot.querySelector('.logo-slot-img');
+      if (!imgEl) { imgEl = document.createElement('img'); imgEl.className = 'logo-slot-img'; slot.insertBefore(imgEl, slot.querySelector('.logo-slot-overlay')); }
+      imgEl.src = data['__logo-' + i]; imgEl.style.display = 'block';
+    }
+  });
+}
+
+// ── Reset all edits ──
+function resetEdits() {
+  if (!confirm('Reset all edits back to defaults?')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  location.reload();
+}
+
+// ── Download HTML with all edits baked in ──
+function saveHTML() {
+  const clone = document.documentElement.cloneNode(true);
+  clone.querySelectorAll('.toolbar, input[type=file]').forEach(el => el.remove());
+  clone.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+  clone.querySelectorAll('.upload-overlay, .img-overlay, .logo-slot-overlay').forEach(el => el.remove());
+  clone.querySelectorAll('[onclick]').forEach(el => el.removeAttribute('onclick'));
+  const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+  const blob = new Blob([html], { type: 'text/html' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = 'taco-bell-one-pager.html';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ── Print to PDF ──
+function printPDF() {
+  if (document.activeElement) document.activeElement.blur();
+  setTimeout(() => window.print(), 150);
+}
+
 // ── Image uploads ──
 function readFile(file, cb) {
   const r = new FileReader();
@@ -663,62 +814,67 @@ function readFile(file, cb) {
   r.readAsDataURL(file);
 }
 
-// Save the current edited page (text + uploaded images) as a downloadable HTML file
-function saveEdits() {
-  const doc = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-  const blob = new Blob([doc], { type: 'text/html' });
-  const a = document.createElement('a');
-  const name = (document.title || 'one-pager').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  a.href = URL.createObjectURL(blob);
-  a.download = name + '-edited.html';
-  document.body.appendChild(a); a.click(); a.remove();
-}
-
-// Revert to the original (discards in-page edits)
-function resetPage() {
-  if (confirm('Reset all edits and reload the original?')) location.reload();
-}
-
 // Amplitude logo
-document.getElementById('upload-amp-logo').addEventListener('change', function() {
+document.getElementById('upload-amp-logo')?.addEventListener('change', function() {
   if (!this.files[0]) return;
   readFile(this.files[0], url => {
-    document.getElementById('amp-logo-display').innerHTML = `<img src="${url}" class="amp-logo-img" alt="Amplitude" style="filter:none;">`;
+    const d = document.getElementById('amp-logo-display');
+    d.src = url;
+    saveToStorage();
   });
   this.value = '';
 });
 
-// Screenshot / quote card
-document.getElementById('upload-screenshot').addEventListener('change', function() {
+// Partner logo
+document.getElementById('upload-partner-logo')?.addEventListener('change', function() {
+  if (!this.files[0]) return;
+  readFile(this.files[0], url => {
+    const d = document.getElementById('partner-logo-display');
+    d.innerHTML = `<img src="${url}" class="partner-logo-img" alt="Partner">`;
+  });
+  this.value = '';
+});
+
+// Screenshot
+document.getElementById('upload-screenshot')?.addEventListener('change', function() {
   if (!this.files[0]) return;
   readFile(this.files[0], url => {
     const img = document.getElementById('screenshot-img');
+    const placeholder = document.getElementById('screenshot-placeholder');
+    const removeBtn = document.getElementById('remove-screenshot-btn');
     img.src = url;
     img.style.display = 'block';
-    document.getElementById('screenshot-placeholder').style.display = 'none';
-    document.getElementById('remove-screenshot-btn').style.display = 'flex';
+    placeholder.style.display = 'none';
+    removeBtn.style.display = 'flex';
   });
   this.value = '';
 });
 
 function removeScreenshot() {
-  const img = document.getElementById('screenshot-img');
-  img.style.display = 'none';
-  img.src = '';
+  document.getElementById('screenshot-img').style.display = 'none';
+  document.getElementById('screenshot-img').src = '';
   document.getElementById('screenshot-placeholder').style.display = 'block';
   document.getElementById('remove-screenshot-btn').style.display = 'none';
 }
 
-// Customer / brand logos
+// Auto-save on any text edit
+document.addEventListener('input', saveToStorage);
+
+// Restore saved edits (script is at bottom of body, DOM already ready)
+restoreFromStorage();
+
+// Customer logos
 function triggerLogoUpload(idx) {
   document.getElementById('upload-logo-' + idx).click();
 }
-for (let i = 0; i < 3; i++) {
+for (let i = 0; i < 7; i++) {
   (function(idx) {
     document.getElementById('upload-logo-' + idx).addEventListener('change', function() {
       if (!this.files[0]) return;
       readFile(this.files[0], url => {
-        const slot = document.querySelectorAll('.logo-slot')[idx];
+        const slots = document.querySelectorAll('.logo-slot');
+        const slot = slots[idx];
+        // Replace text with image
         const textEl = slot.querySelector('.logo-slot-text');
         if (textEl) textEl.style.display = 'none';
         let imgEl = slot.querySelector('.logo-slot-img');
@@ -735,5 +891,6 @@ for (let i = 0; i < 3; i++) {
   })(i);
 }
 </script>
-</body>
-</html>
+
+
+</body></html>
